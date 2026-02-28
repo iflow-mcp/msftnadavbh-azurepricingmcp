@@ -3,7 +3,7 @@ requires = ["setuptools>=65.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "azure-pricing-mcp"
+name = "iflow-mcp_msftnadavbh-azurepricingmcp"
 version = "3.3.0"
 description = "A Model Context Protocol server for querying Azure retail pricing information"
 readme = "README.md"
